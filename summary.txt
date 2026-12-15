@@ -1,0 +1,24 @@
+saved graphs/1_time_vs_size.png
+saved graphs/2_speedup_vs_size.png
+saved graphs/3_omp_by_setting.png
+saved graphs/3_mpi_by_setting.png
+saved graphs/3_cuda_kernel_by_setting.png
+saved graphs/3_cuda_total_by_setting.png
+saved graphs/4_speedup_largest_size.png
+
+Summary (best setting per version):
+         dataset      n        MB    seq (s)            omp            mpi    cuda_kernel     cuda_total
+           LFAT5     14     0.001     0.0000          0.05x          0.50x          0.00x          0.00x
+        bcsstm02     66     0.033     0.0000          0.30x          0.51x          0.02x          0.02x
+        bcsstk05    153     0.179     0.0003          0.48x          0.84x          0.10x          0.09x
+         mhdb416    416     1.320     0.0058          0.58x          3.09x          0.66x          0.62x
+         494_bus    494     1.862     0.0069          0.57x          1.98x          0.71x          0.66x
+        bcsstm19    817     5.093     0.0521          1.63x          2.66x          2.30x          2.09x
+        bcsstk10   1086     8.998     0.1425          2.34x          6.07x          3.96x          3.58x
+        bcsstm12   1473    16.554     0.3630          2.24x          5.83x          6.18x          5.66x
+        bcsstk13   2003    30.609     0.9382          3.08x          7.07x          9.71x          8.56x
+        bcsstm23   3134    74.936     4.0226          1.85x          6.24x         17.64x         15.22x
+         sts4098   4098   128.125     9.2554          1.45x          5.36x         20.85x         19.13x
+        s3rmt3m3   5357   218.944    20.7331          0.99x          4.32x         17.96x         16.85x
+             Kuu   7102   384.814    46.1427          0.75x          0.99x         18.34x         17.22x
+           aft01   8205   513.626    79.0908          0.76x          4.79x         21.51x         20.57x

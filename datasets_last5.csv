@@ -1,0 +1,6 @@
+dataset_id,name,file,n,matrix_bytes,size,expected_checksum
+96,ex15,C:\Users\User\source\repos\CUDA_CHOLESKY\mtx_benchmark\datasets\ex15.mtx,6867,377245512,359.769 MB,5.7833602722e+06
+97,Kuu,C:\Users\User\source\repos\CUDA_CHOLESKY\mtx_benchmark\datasets\Kuu.mtx,7102,403507232,384.814 MB,8.1069512799e+02
+98,Muu,C:\Users\User\source\repos\CUDA_CHOLESKY\mtx_benchmark\datasets\Muu.mtx,7102,403507232,384.814 MB,1.1290467787e+02
+99,bcsstk38,C:\Users\User\source\repos\CUDA_CHOLESKY\mtx_benchmark\datasets\bcsstk38.mtx,8032,516104192,492.195 MB,1.2880709338e+07
+100,aft01,C:\Users\User\source\repos\CUDA_CHOLESKY\mtx_benchmark\datasets\aft01.mtx,8205,538576200,513.626 MB,3.1622804645e+07
